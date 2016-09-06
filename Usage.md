@@ -33,11 +33,10 @@ The red part is the token. You will need this to connect with the client.
 * The JavaFx client from here
 
 **Connect:**  
-1. Open the downloaded jar file.  
-You should see a window like this:  
-![The JavaFx client login window](images/usage/fxclient/login_window.png)  
-2. Enter the hostname in the first text field, the port in the second and the token you generated in the third text field
-3. Click `Login`
+  1. Open the downloaded jar file. You should see a window like this:  
+![The login window](images/usage/fxclient/login_window.png)
+  2. Enter the hostname in the first text field, the port in the second and the token you generated in the third text field
+  3. Click `Login`
 
 <br>
 ### Console client
