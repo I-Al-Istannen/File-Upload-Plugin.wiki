@@ -1,11 +1,11 @@
 # Usage
 
 ## Contents:
-1. Plugin
+1. [[Plugin|Usage#plugin]]
   1. Setup
   2. Create the Token
-2. JavaFx client
-3. Console client
+2. [[JavaFx client|Usage#javafx-client]]
+3. [[Console client|Usage#console-client]]
 
 <br>
 ### Plugin
