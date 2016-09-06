@@ -1,8 +1,8 @@
 # Protocol
 
 ## States
-1. Authentication
-2. Actions
+1. [[Authentication|Protocol#1-authentication]]
+2. [[Actions|Protocol#2-actions]]
   1. Request Available Paths
   1. Upload File
   2. Download File
@@ -19,7 +19,7 @@ If the `AuthenticationState` is `INVALID_TOKEN`, the connection will instantly b
 ### 2. Actions
 For all of these to work, you must be authenticated.
 
-**1. Request Available Paths**
+**i. Request Available Paths**
 ```java
 CLIENT -> SERVER
   PacketRequestAvailablePaths
@@ -27,7 +27,7 @@ SERVER -> CLIENT
   PacketListAvailablePaths
 ```
 
-**2. Upload file**
+**ii. Upload file**
 ```java
 CLIENT -> SERVER
   PacketPostFile
@@ -39,7 +39,7 @@ SERVER -> CLIENT
   PacketWriteException   | PacketOperationSuccessful
 ```
 
-**3. Download file**
+**iii. Download file**
 ```java
 CLIENT -> SERVER
   PacketRequestFile
