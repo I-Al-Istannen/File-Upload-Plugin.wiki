@@ -3,4 +3,5 @@
 _It should just give a small overview._
 
 ## Pages:
-* Protocol
+* [Usage](Usage)
+* [Protocol](Protocol)
